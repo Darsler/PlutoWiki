@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/surface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <!-- Левая колонка - изображение -->
+        <FrameLayout
+            android:id="@+id/moveImageContainer"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:background="@color/cardBackground"
+            android:layout_marginEnd="12dp">
+
+            <ImageView
+                android:id="@+id/moveImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/noImageLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:visibility="visible">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Нет фото"
+                    android:textSize="10sp"
+                    android:textColor="@color/textSecondary" />
+
+                <Button
+                    android:id="@+id/addImageButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+"
+                    android:textSize="12sp"
+                    android:minWidth="40dp"
+                    android:minHeight="40dp"
+                    android:backgroundTint="@color/buttonPrimary" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+        <!-- Правая колонка - описание и кнопка удаления -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/moveDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Описание хода..."
+                android:textSize="14sp"
+                android:textColor="@color/textPrimary"
+                android:background="@drawable/description_background"
+                android:padding="8dp"
+                android:minLines="2"
+                android:maxLines="4"
+                android:inputType="textMultiLine"
+                android:layout_marginBottom="8dp" />
+
+            <Button
+                android:id="@+id/deleteMoveButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Удалить"
+                android:textSize="12sp"
+                android:backgroundTint="@color/error"
+                android:layout_gravity="end" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Скрытые кнопки управления изображением (для простоты используем только кнопку +) -->
+    <LinearLayout
+        android:id="@+id/imageButtonsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone" />
+
+</androidx.cardview.widget.CardView>

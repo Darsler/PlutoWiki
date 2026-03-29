@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="primary">#BAB7B3</color>          <!-- Основной цвет приложения -->
+    <color name="primaryDark">#817C91</color>      <!-- Темный вариант основного -->
+    <color name="accent">#A6841B</color>           <!-- Акцентный цвет -->
+
+    <!-- Фоновые цвета -->
+    <color name="background">#121212</color>       <!-- Основной фон -->
+    <color name="surface">#0E2060</color>          <!-- Поверхность карточек/панелей -->
+    <color name="cardBackground">#2D2D2D</color>   <!-- Фон карточек -->
+
+    <!-- Цвета текста -->
+    <color name="textPrimary">#FAEFEF</color>      <!-- Основной текст -->
+    <color name="textSecondary">#C38768</color>    <!-- Второстепенный текст -->
+    <color name="textHint">#4E8916</color>         <!-- Подсказки -->
+
+    <!-- Цвета навигации -->
+    <color name="navigationBackground">#4B3027</color>   <!-- Фон навигации -->
+    <color name="navigationItem">#B76E0A</color>        <!-- Цвет пунктов меню -->
+
+    <!-- Цвета для кнопок (будут активны позже) -->
+    <color name="buttonPrimary">#935C99</color>
+    <color name="buttonPrimaryPressed">#0F91CE</color>
+
+    <!-- Дополнительные цвета -->
+    <color name="divider">#2C2C2C</color>          <!-- Разделители -->
+    <color name="error">#731914</color>            <!-- Ошибки -->
+    <color name="success">#CBCF48</color>          <!-- Успех -->
+</resources>

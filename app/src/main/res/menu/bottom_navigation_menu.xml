@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_characters"
+        android:title="Персонажи"
+        android:enabled="true" />
+
+    <item
+        android:id="@+id/navigation_map"
+        android:title="Карта"
+        android:enabled="true" />
+
+    <item
+        android:id="@+id/navigation_items"
+        android:title="Предметы"
+        android:enabled="true" />
+
+    <item
+        android:id="@+id/navigation_effects"
+        android:title="Эффекты"
+        android:enabled="true" />
+
+    <item
+        android:id="@+id/navigation_enemies"
+        android:title="Противники"
+        android:enabled="true" />
+
+</menu>

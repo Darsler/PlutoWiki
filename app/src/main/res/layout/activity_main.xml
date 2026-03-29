@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".MainActivity">
+
+    <!-- ScrollView для возможности прокрутки контента - ДОБАВЛЯЕМ ID -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@+id/bottomNavigation"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Верхняя часть с изображением-фоном -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="250dp"
+                android:background="@color/surface">
+
+                <!-- Фоновое изображение -->
+                <ImageView
+                    android:id="@+id/library_hero"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:alpha="0.7"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/library_hero" />
+
+                <!-- Контент поверх изображения -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Название игры -->
+                    <ImageView
+                        android:id="@+id/gameLogo"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:adjustViewBounds="true"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:maxHeight="100dp"
+                        android:src="@drawable/logo" />
+
+                </LinearLayout>
+
+            </FrameLayout>
+            <!-- Нижняя навигация -->
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottomNavigation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:menu="@menu/bottom_navigation_menu"
+                android:background="@color/navigationBackground"
+                app:itemIconTint="@color/navigationItem"
+                app:itemTextColor="@color/navigationItem"
+                app:labelVisibilityMode="labeled" />
+
+            <EditText
+                android:id="@+id/gameDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Описание игры..."
+                android:textSize="14sp"
+                android:textColor="@color/buttonPrimaryPressed"
+                android:background="@drawable/description_background"
+                android:padding="12dp"
+                android:minLines="3"
+                android:maxLines="8"
+                android:inputType="textMultiLine"
+                android:gravity="center" />
+
+            <!-- Контейнер для динамического контента -->
+            <LinearLayout
+                android:id="@+id/contentContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp" />
+
+            <!-- Кнопки добавления -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:gravity="center">
+
+                <Button
+                    android:id="@+id/addTextButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Добавить текст"
+                    android:textSize="14sp"
+                    android:layout_marginEnd="8dp"
+                    android:backgroundTint="@color/buttonPrimary"
+                    android:textColor="@color/textPrimary" />
+
+                <Button
+                    android:id="@+id/addImageButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Добавить изображение"
+                    android:textSize="14sp"
+                    android:layout_marginStart="8dp"
+                    android:backgroundTint="@color/buttonPrimary"
+                    android:textColor="@color/textPrimary" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
